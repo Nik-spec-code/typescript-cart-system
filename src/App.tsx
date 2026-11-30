@@ -1,7 +1,14 @@
+import { Toaster } from "@/components/ui/sonner";
+import router from "@/Routes/Route";
+import { RouterProvider } from "react-router-dom";
+
 const App = () => {
   return (
-    <div>App</div>
-  )
-}
+    <>
+      <RouterProvider router={router} />
+      <Toaster position="bottom-right" />
+    </>
+  );
+};
 
-export default App
+export default App;
